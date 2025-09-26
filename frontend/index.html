@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <title>แกลเลอรี่งานศิลป์</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header>
+    <h1>🎨 แกลเลอรี่ในงาน ‘The 69th National Exhibition of Art’ </h1>
+  </header>
+
+  <main class="container">
+    <div id="grid" class="grid"></div>
+    <aside id="sidebar" class="sidebar">
+      <div class="placeholder">
+        <p>คลิกรูปทางซ้ายเพื่อแสดงคำบรรยาย</p>
+      
+      </div>
+      <div id="details" class="details hidden">
+        <img id="detailImage" alt="preview" />
+        <h2 id="detailTitle">รายละเอียด</h2>
+        <p id="detailDesc"></p>
+      </div>
+    </aside>
+  </main>
+
+
+
+  <script>
+    // ชี้ API base (ตอน dev ใช้พอร์ต 3000; โปรดักชันให้ตั้งเป็นโดเมนเดียวกับเว็บ)
+    const API_BASE = (window.API_BASE) || 'http://localhost:3000';
+  </script>
+  <script src="/app.js"></script>
+</body>
+</html>
