@@ -11,12 +11,9 @@ CREATE TABLE images (
 
 -- mockup data: เก็บ path แบบสัมพันธ์กับ backend static /images
 INSERT INTO images (description, img_path) VALUES
-('ธรรมชาติที่เงียบสงบ 🍃', '/images/1.jpg'),
-('ท้องฟ้าและภูเขา ⛰️', '/images/2.jpg'),
-('เมืองยามค่ำคืน 🌆', '/images/3.jpg'),
-('ดอกไม้สีสันสดใส 🌸', '/images/4.jpg'),
-('ดอกไม้สีสันสดใส 🌸', '/images/5.jpg'),
-('วิวทะเลสุดโรแมนติก 🌊', '/images/6.jpg'),
-('ดอกไม้สีสันสดใส 🌸', '/images/8.jpg'),
-('วิวทะเลสุดโรแมนติก 🌊', '/images/9.jpg'),
-('วิวทะเลสุดโรแมนติก 🌊', '/images/7.jpg');
+('ธรรมชาติที่เงียบสงบ 🍃', '/images/11.jpg'),
+('ท้องฟ้าและภูเขา ⛰️', '/images/12.jpg'),
+('เมืองยามค่ำคืน 🌆', '/images/13.jpg'),
+('ดอกไม้สีสันสดใส 🌸', '/images/14.jpg'),
+('ดอกไม้สีสันสดใส 🌸', '/images/15.jpg'),
+
